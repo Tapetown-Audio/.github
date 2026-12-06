@@ -21,6 +21,10 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 | `tapetown-indie-mcp` | Read-only Model Context Protocol (MCP) server for Tapetown's public independent record label directory, live sessions archive, and studio prep tools | `mcp.tapetownstudio.com` · `@tapetown-audio/indie-mcp` | MIT |
 | `mix-notes-markers` | Universal plain-text mix revision notes to DAW markers converter (Pro Tools MIDI, REAPER CSV/Regions, Logic/Cubase/Studio One MIDI, Audacity) | `markers.tapetownstudio.com` · `@tapetown-audio/mix-notes-markers` | MIT |
 | `release-credits` | Enter album or live-session credits once to generate Bandcamp, YouTube, distributor, press one-sheet, MusicBrainz/Discogs, and Schema.org `MusicAlbum` JSON-LD outputs | `credits.tapetownstudio.com` · `@tapetown-audio/release-credits` | MIT |
+| `phase-lab` | Browser-local multi-mic WAV phase/delay cross-correlation analyzer, 2D bleed & 3:1 rule stage, and comb-filter response lab | `phase.tapetownstudio.com` · `@tapetown-audio/phase-lab` | MIT |
+| `vinyl-side-planner` | Vinyl (12"/10"/7"/2xLP) and cassette side-length sequencer, linear groove-velocity visualizer, WAV sub-150 Hz stereo-bass & sibilance check, and cutting cue-sheet exporter | `vinylplanner.tapetownstudio.com` · `@tapetown-audio/vinyl-side-planner` | MIT |
+| `recall-sheet` | Open `.recall.json` analog outboard recall sheet studio (SSL Fusion, SSL G-Bus, TEAC 3440, 1176, LA-2A, Pultec, API 550A), Mix Rev 1 vs. Rev 2 diff engine, and printable vector SVG/PDF sheets | `recall.tapetownstudio.com` · `@tapetown-audio/recall-sheet` | MIT |
+| `room-acoustics` | Rectangular room modes (axial/tangential/oblique), Bolt & Bonello checks, draggable SBIR & first-reflection SVG floor/elevation plans, and Miki (1990) porous absorber model | `acoustics.tapetownstudio.com` · `@tapetown-audio/room-acoustics` | MIT |
 
 ## Free Tapetown Directories
 
