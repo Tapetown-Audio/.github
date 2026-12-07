@@ -27,6 +27,7 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 | `room-acoustics` | Rectangular room modes (axial/tangential/oblique), Bolt & Bonello checks, draggable SBIR & first-reflection SVG floor/elevation plans, and Miki (1990) porous absorber model | `acoustics.tapetownstudio.com` · `@tapetown-audio/room-acoustics` | MIT |
 | `tempo-map-extractor` | Browser-local beat & drift tracker, Spacebar tap-along mode, BPM vs. Time SVG curve, and DAW-ready Standard MIDI (`.mid`) tempo map exporter for unquantized live takes | `tempo.tapetownstudio.com` · `@tapetown-audio/tempo-map-extractor` | MIT |
 | `session-bag` | Recording Academy P&E Wing archival hygiene checker and RFC 8493 BagIt SHA-256 bit-rot verifier (browser `SubtleCrypto` + Node CLI) | `archive.tapetownstudio.com` · `@tapetown-audio/session-bag` | MIT |
+| `ab-match` | Browser-local ITU-R BS.1770-4 loudness-matched A/B/C/D mix and master comparator with attenuate-only level matching, automatic start-offset alignment, and blind A/B mode | `ab.tapetownstudio.com` · `@tapetown-audio/ab-match` | MIT |
 
 ## Free Tapetown Directories
 
@@ -34,6 +35,7 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 - [Tapetown Sessions Archive](https://sessions.tapetownstudio.com/)
 - [Vinyl Pressing Plant Directory](https://vinylpressing.tapetownstudio.com/)
 - [Cassette Duplication Plant Directory](https://cassetteduplication.tapetownstudio.com/)
+- [Music Blogs Directory](https://musicblogs.tapetownstudio.com/)
 
 ## Licensing & Citation
 
