@@ -25,6 +25,8 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 | `vinyl-side-planner` | Vinyl (12"/10"/7"/2xLP) and cassette side-length sequencer, linear groove-velocity visualizer, WAV sub-150 Hz stereo-bass & sibilance check, and cutting cue-sheet exporter | `vinylplanner.tapetownstudio.com` · `@tapetown-audio/vinyl-side-planner` | MIT |
 | `recall-sheet` | Open `.recall.json` analog outboard recall sheet studio (SSL Fusion, SSL G-Bus, TEAC 3440, 1176, LA-2A, Pultec, API 550A), Mix Rev 1 vs. Rev 2 diff engine, and printable vector SVG/PDF sheets | `recall.tapetownstudio.com` · `@tapetown-audio/recall-sheet` | MIT |
 | `room-acoustics` | Rectangular room modes (axial/tangential/oblique), Bolt & Bonello checks, draggable SBIR & first-reflection SVG floor/elevation plans, and Miki (1990) porous absorber model | `acoustics.tapetownstudio.com` · `@tapetown-audio/room-acoustics` | MIT |
+| `tempo-map-extractor` | Browser-local beat & drift tracker, Spacebar tap-along mode, BPM vs. Time SVG curve, and DAW-ready Standard MIDI (`.mid`) tempo map exporter for unquantized live takes | `tempo.tapetownstudio.com` · `@tapetown-audio/tempo-map-extractor` | MIT |
+| `session-bag` | Recording Academy P&E Wing archival hygiene checker and RFC 8493 BagIt SHA-256 bit-rot verifier (browser `SubtleCrypto` + Node CLI) | `archive.tapetownstudio.com` · `@tapetown-audio/session-bag` | MIT |
 
 ## Free Tapetown Directories
 
