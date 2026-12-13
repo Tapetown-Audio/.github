@@ -28,6 +28,11 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 | `tempo-map-extractor` | Browser-local beat & drift tracker, Spacebar tap-along mode, BPM vs. Time SVG curve, and DAW-ready Standard MIDI (`.mid`) tempo map exporter for unquantized live takes | `tempo.tapetownstudio.com` · `@tapetown-audio/tempo-map-extractor` | MIT |
 | `session-bag` | Recording Academy P&E Wing archival hygiene checker and RFC 8493 BagIt SHA-256 bit-rot verifier (browser `SubtleCrypto` + Node CLI) | `archive.tapetownstudio.com` · `@tapetown-audio/session-bag` | MIT |
 | `ab-match` | Browser-local ITU-R BS.1770-4 loudness-matched A/B/C/D mix and master comparator with attenuate-only level matching, automatic start-offset alignment, and blind A/B mode | `ab.tapetownstudio.com` · `@tapetown-audio/ab-match` | MIT |
+| `null-delta` | Browser-local sample-accurate 180-degree polarity-flip null test, automatic FFT offset alignment, 7-band frequency delta analyzer, 3-way A/B/Delta auditioning, and 24-bit residual WAV export | `null.tapetownstudio.com` · `@tapetown-audio/null-delta` | MIT |
+| `patchbay-craft` | Declarative `.patchbay.json` studio generating 1:1 millimeter-calibrated printable 19-inch 48-pt TRS and 96-pt TT patchbay strips with a 100.0 mm calibration ruler, DB25 AES59 pinouts, and auto signal-flow SVG | `patchbay.tapetownstudio.com` · `@tapetown-audio/patchbay-craft` | MIT |
+| `stream-norm` | Browser-local ITU-R BS.1770-4 and EBU R128 streaming loudness normalization simulator and dynamic headroom matrix across Spotify, Apple Music, YouTube, Tidal, Amazon Music, Deezer, and Bandcamp | `loudness.tapetownstudio.com` · `@tapetown-audio/stream-norm` | MIT |
+| `ir-sweep` | Browser-local Angelo Farina Exponential Sine Sweep room, spring, and cabinet Impulse Response capturer, FFT deconvolver, ISO 3382 Schroeder RT60 analyzer, ConvolverNode auditioner, and 24-bit WAV IR exporter | `ir.tapetownstudio.com` · `@tapetown-audio/ir-sweep` | MIT |
+| `split-sheet` | Zero-account, browser-local songwriting, publishing, and master recording split-sheet builder and printable PDF generator with Release Credits JSON handoff | `splits.tapetownstudio.com` · `@tapetown-audio/split-sheet` | MIT |
 
 ## Free Tapetown Directories
 
