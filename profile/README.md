@@ -15,8 +15,11 @@ Since 2011, the studio team has worked with more than 200 artists across indie r
 
 ## Public Repositories
 
+Browse all 16 tools and 5 directories organized by record-making workflow stage at **[tools.tapetownstudio.com](https://tools.tapetownstudio.com/)**.
+
 | Tool | Purpose | Web App / Package | License |
 | :--- | :--- | :--- | :--- |
+| `tapetown-tools-hub` | Canonical workflow index, comparison matrix, and record-making playbooks for all 16 tools and 5 directories | `tools.tapetownstudio.com` | MIT |
 | `tapetown-preflight` | Browser-local multitrack and stereo master pre-flight checker (WAV/AIFF headers, alignment, dual-mono, clipping, headroom, DC offset) | `prep.tapetownstudio.com` · `@tapetown-audio/preflight-core` | MIT |
 | `tapetown-indie-mcp` | Read-only Model Context Protocol (MCP) server for Tapetown's public independent record label directory, live sessions archive, and studio prep tools | `mcp.tapetownstudio.com` · `@tapetown-audio/indie-mcp` | MIT |
 | `mix-notes-markers` | Universal plain-text mix revision notes to DAW markers converter (Pro Tools MIDI, REAPER CSV/Regions, Logic/Cubase/Studio One MIDI, Audacity) | `markers.tapetownstudio.com` · `@tapetown-audio/mix-notes-markers` | MIT |
